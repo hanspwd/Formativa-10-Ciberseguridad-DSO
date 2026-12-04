@@ -60,7 +60,8 @@ pipeline {
                         ${SCANNER_HOME}/bin/sonar-scanner \
                             -Dsonar.projectKey=actividad322-flask-dso \
                             -Dsonar.sources=. \
-                            -Dsonar.exclusions=.venv/**,reportes-seguridad/**,__pycache__/**
+                            -Dsonar.exclusions=.venv/**,reportes-seguridad/**,__pycache__/** \
+                            -Dsonar.token=${SONAR_AUTH_TOKEN}
                     '''
                 }
             }
